@@ -1,5 +1,5 @@
 # shp2gmt：讀取 ESRI shape檔並轉換為 gmt (psxy) 格式。
-##目的：將 shapefile 中的形狀提取並轉換為 gmt psxy 支援格式之文件。
+## 目的：將 shapefile 中的形狀提取並轉換為 gmt psxy 支援格式之文件。
 
 ## 需求：
 * Python 2.7 或 3.X，目前以Python 3.5 測試以及開發。
@@ -58,8 +58,9 @@ GMT file saved to:
 4. 請至 shapefile 旁找到「.gmt」檔案即是輸出的檔案。  
   
 ## 作者
-Sun ChengWei 2017 @ National Taiwan University
-Contact : r05224123<at>ntu.edu.tw
+Sun ChengWei 2017 @ National Taiwan University  
+Contact : r05224123\<at\>ntu.edu.tw  
+
 ## 附錄
 * GMT psxy 文件格式:
     * 每欄為一點，以空白分隔的 X 與 Y 座標。
